@@ -40,6 +40,7 @@ else:
     model, vectorizer = train_and_save_model(df)
 
 # User input
+st.subheader("Tugas Sesi 14 : Mochamad Radmdhan Irawan")
 st.subheader("Cek apakah SMS termasuk spam:")
 user_input = st.text_area("Masukkan pesan SMS:")
 
